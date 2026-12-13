@@ -41,7 +41,7 @@
   }
 
   // ── Dictionary: key -> { en, fr, de, es, it, nl } ─────────────────────────
-  // English is authoritative. Brand names (URBN, Heirstone), product names
+  // English is authoritative. Brand names (URBN, Heritor), product names
   // (Stay vs Go, Market Scan), city/market names and currencies are NOT keyed.
   var T = {
     // Navigation
@@ -59,7 +59,7 @@
     'nav.signOut':   { en: 'Sign Out', fr: 'Se déconnecter', de: 'Abmelden', es: 'Cerrar sesión', it: 'Esci', nl: 'Uitloggen' },
     'nav.menu':      { en: 'Menu', fr: 'Menu', de: 'Menü', es: 'Menú', it: 'Menu', nl: 'Menu' },
     'a11y.skip':     { en: 'Skip to main content', fr: 'Aller au contenu principal', de: 'Zum Hauptinhalt springen', es: 'Saltar al contenido principal', it: 'Vai al contenuto principale', nl: 'Naar hoofdinhoud' },
-    'brand.subsidiary': { en: 'a Heirstone Ventures company', fr: 'une société Heirstone Ventures', de: 'ein Unternehmen von Heirstone Ventures', es: 'una empresa de Heirstone Ventures', it: 'una società di Heirstone Ventures', nl: 'een Heirstone Ventures-bedrijf' },
+    'brand.subsidiary': { en: 'a Heritor Ventures company', fr: 'une société Heritor Ventures', de: 'ein Unternehmen von Heritor Ventures', es: 'una empresa de Heritor Ventures', it: 'una società di Heritor Ventures', nl: 'een Heritor Ventures-bedrijf' },
 
     // Footer
     'footer.platform':      { en: 'Platform', fr: 'Plateforme', de: 'Plattform', es: 'Plataforma', it: 'Piattaforma', nl: 'Platform' },
