@@ -230,7 +230,7 @@ function injectFooter(base='') {
       <div class="footer-grid">
         <div>
           <div class="footer-brand-name">URBN</div>
-          <div class="footer-brand-sub"><a href="https://www.heirstoneventures.com" target="_blank" rel="noopener" data-i18n="brand.subsidiary">a Heritor Ventures company</a></div>
+          <div class="footer-brand-sub"><a href="https://www.heritorventures.com" target="_blank" rel="noopener" data-i18n="brand.subsidiary">a Heritor Ventures company</a></div>
           <p class="footer-brand-desc" data-i18n="footer.brandDesc">Premium office discovery for corporate occupiers entering Africa & MENA. Verified listings. Protected introductions.</p>
         </div>
         <div class="fc">
